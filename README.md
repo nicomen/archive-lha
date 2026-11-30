@@ -1,4 +1,8 @@
-Archive-Lha
+# Archive-Lha
+
+[![CPAN](https://img.shields.io/cpan/v/Archive-Lha)](https://metacpan.org/dist/Archive-Lha)
+[![Kwalitee](https://cpants.cpanauthors.org/dist/Archive-Lha.svg)](https://cpants.cpanauthors.org/dist/Archive-Lha)
+[![CPAN Testers](https://img.shields.io/badge/CPAN%20Testers-matrix-blue)](https://matrix.cpantesters.org/?dist=Archive-Lha)
 
 Read and extract .LZH/.LHA archives (Amiga, MS-DOS, Japanese).
 
@@ -6,26 +10,25 @@ Supports header levels 0, 1 and 2, and decompression methods lh0
 (stored), lh5, lh6 and lh7. XS/C decompression based on LHa for UNIX.
 
 Includes two command-line tools: plha (LhA-compatible) and plhasa
-(lhasa-compatible, activated via symlink).
+(lhasa-compatible).
 
-INSTALLATION
+## Installation
 
     perl Makefile.PL
     make
     make test
     make install
 
-DEPENDENCIES
+## Dependencies
 
-    Exporter::Lite
     Encode
+    Exporter::Lite
     File::Basename, File::Path
     Getopt::Long
-    Log::Dispatch
+    POSIX
     Time::Moment
-    Data::Dump
 
-COMMAND LINE TOOLS
+## Command-line tools
 
     plha v archive.lha       # list (LhA verbose format)
     plha l archive.lha       # list (terse format)
@@ -34,7 +37,7 @@ COMMAND LINE TOOLS
 
     plhasa -v archive.lha    # lhasa-compatible listing
 
-COPYRIGHT AND LICENSE
+## Copyright and license
 
 Copyright (C) 2007 Kenichi Ishigaki
 Copyright (C) 2025-2026 Nicolas Mendoza
